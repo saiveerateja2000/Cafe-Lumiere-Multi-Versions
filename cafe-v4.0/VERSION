@@ -1,0 +1,10 @@
+4.0
+
+Version History:
+- v1.0: Initial Release
+- v2.0: Enhanced version with improved performance and stability
+- v3.0: Modern visual redesign
+- v4.0: React frontend with Nginx reverse proxy, on-prem Kubernetes focused
+  - Functionality preserved (order, kitchen, display workflows)
+  - Frontend migrated from Flask-rendered templates to React SPA
+  - Nginx serves frontend and proxies API traffic to Python backend services
